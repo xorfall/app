@@ -2,7 +2,7 @@
 
 Portable preview for AMD64 · See the release notes for this build.
 
-**[Download for Windows x64](https://github.com/xorfall/app/releases/download/windows-x64-20261213-174643-959a2b25/Harness-Imece-win32-x64.zip)** · [SHA-256 checksum](https://github.com/xorfall/app/releases/download/windows-x64-20261213-174643-959a2b25/SHA256SUMS) · [Release notes](https://github.com/xorfall/app/releases/tag/windows-x64-20261213-174643-959a2b25)
+**[Download for Windows x64](https://github.com/xorfall/app/releases/download/windows-x64-20261213-180812-28a5a6d1/Harness-Imece-win32-x64.zip)** · [SHA-256 checksum](https://github.com/xorfall/app/releases/download/windows-x64-20261213-180812-28a5a6d1/SHA256SUMS) · [Release notes](https://github.com/xorfall/app/releases/tag/windows-x64-20261213-180812-28a5a6d1)
 
 ## Getting started
 
