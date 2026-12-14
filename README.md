@@ -1,15 +1,19 @@
 # Harness and Imece for Windows x64
 
-Portable preview for AMD64 · See the release notes for this build.
+Preview `windows-x64-20261214-072926-f63bf0dd` · AMD64 · [Release notes](https://github.com/xorfall/app/releases/tag/windows-x64-20261214-072926-f63bf0dd)
 
-**[Download for Windows x64](https://github.com/xorfall/app/releases/download/windows-x64-20261213-211734-fcedaf64/Harness-Imece-win32-x64.zip)** · [SHA-256 checksum](https://github.com/xorfall/app/releases/download/windows-x64-20261213-211734-fcedaf64/SHA256SUMS) · [Release notes](https://github.com/xorfall/app/releases/tag/windows-x64-20261213-211734-fcedaf64)
+## Download from a repository mirror
 
-## Getting started
+1. Download the full [main.zip](https://github.com/xorfall/app/archive/refs/heads/main.zip). Extract it to a short writable path, for example `C:\Tools`. Keep the entire `app-main` folder together.
+2. Double-click **Prepare.cmd** inside `app-main`. It combines 11 parts, verifies the ZIP's SHA-256 and extracts it locally with Windows certutil, findstr and tar. Allow 4 GB of free space. No network, admin access, Node or compiler is required. Use an empty folder for a new download.
+3. In **Windows-AMD64**, open **Harness Offline.cmd** and add your private model server in Settings → Models. Use **Imece Offline.cmd** for team work with the same offline profile. Keep the launchers beside the two application folders.
 
-1. Extract the entire ZIP into a folder, for example `C:\Tools\Harness-Imece`. Keep the Harness and Imece folders together.
-2. Open `Imece\Imece.exe`. If Harness is closed, choose **Start Harness**. To open Harness with its own window, use `Harness\Harness.exe`.
-3. Use **Open a project…** to choose an empty test folder. You can make shortcuts to both executables.
+Check `VERSION.txt` for the build your mirror returned. Compare its digest with a trusted record. The checksum below covers the inner application ZIP. The enclosing branch ZIP may change.
 
-No local compilation, Node or npm setup is required to open the desktop applications. A provider account or additional agent tools may be required to run a model. The preview has no installer or automatic update process.
+## Direct download
 
-The Windows ARM64 build was exercised with synthetic projects in a virtual machine. The x64 build has been checked at the archive and binary level only. Test with sample data first.
+[Download for Windows x64](https://github.com/xorfall/app/releases/download/windows-x64-20261214-072926-f63bf0dd/Harness-Imece-win32-x64.zip) · [SHA-256 checksum](https://github.com/xorfall/app/releases/download/windows-x64-20261214-072926-f63bf0dd/SHA256SUMS)
+
+Extract the direct ZIP and follow step 3. For the ordinary profile, run `Imece\Imece.exe` or `Harness\Harness.exe`. Test with a sample project before working with real files. The applications are portable and do not update themselves.
+
+`928cb9dd325fac7e1e131a7ae308a8091e76ea1ed5815595d96234057f71c2f9`
